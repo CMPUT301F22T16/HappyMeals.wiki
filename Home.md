@@ -12,7 +12,7 @@ here is our assignment description
 | John Yu  | junye  | JohnYu2000  |
 | Mohammad Hammad  | hammad  |MHUalberta  |
 | Yihe Wang  | yihe2  |yihe2  |
-| Content Cell  | Content Cell  |Content Cell  |
+| Shehraj Singh  | shehraj  | shehraj123  |
 | Content Cell  | Content Cell  |Content Cell  |
 
 
