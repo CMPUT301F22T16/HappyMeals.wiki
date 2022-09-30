@@ -1,4 +1,5 @@
 Welcome to the HappyMeals wiki!
+here is our assignment description
 [Assignment Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633)
 
 ***
@@ -23,5 +24,5 @@ Start Oct 6th
 ***
 # Project Milestones
 1. Part one
-> Team.txt
+> [Team](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633)
 
