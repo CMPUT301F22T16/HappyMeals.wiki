@@ -9,7 +9,7 @@ here is our assignment description
 | Name  | CCID |User Name |
 | ------------- | ------------- |------------- |
 | Qi Zhou  | qzhou2 |Jayparkrighthere |
-| Content Cell  | Content Cell  |Content Cell  |
+| John Yu  | junye  | JohnYu2000  |
 | Content Cell  | Content Cell  |Content Cell  |
 | Content Cell  | Content Cell  |Content Cell  |
 | Content Cell  | Content Cell  |Content Cell  |
