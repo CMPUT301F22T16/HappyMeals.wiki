@@ -13,7 +13,7 @@ here is our assignment description
 | Mohammad Hammad  | hammad  |MHUalberta  |
 | Yihe Wang  | yihe2  |yihe2  |
 | Shehraj Singh  | shehraj  | shehraj123  |
-| Content Cell  | Content Cell  |Content Cell  |
+| Tianyuan Fang  | tianyuan  |CarlHat  |
 
 
 ***
