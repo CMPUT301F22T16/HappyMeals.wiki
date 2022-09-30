@@ -11,7 +11,7 @@ here is our assignment description
 | Qi Zhou  | qzhou2 |Jayparkrighthere |
 | John Yu  | junye  | JohnYu2000  |
 | Mohammad Hammad  | hammad  |MHUalberta  |
-| Content Cell  | Content Cell  |Content Cell  |
+| Yihe Wang  | yihe2  |yihe2  |
 | Content Cell  | Content Cell  |Content Cell  |
 | Content Cell  | Content Cell  |Content Cell  |
 
