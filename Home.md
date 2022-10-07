@@ -20,6 +20,7 @@ here is our assignment description
 
 # Meeting Minutes
 * [06 October 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-2022-10-06)
+https://github.com/CMPUT301F22T16/HappyMeals.wiki.git
 
 ***
 # Project Milestones
