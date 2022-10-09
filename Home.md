@@ -26,4 +26,5 @@ here is our assignment description
 # Project Milestones
 1. Part one
 > [Team](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633)
+2. Part two
 
