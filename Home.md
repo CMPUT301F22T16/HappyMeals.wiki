@@ -27,4 +27,5 @@ here is our assignment description
 1. Part one
 > [Team](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633)
 2. Part two
+[HappyMeals Storyboard.pdf](https://github.com/CMPUT301F22T16/HappyMeals/files/9742637/HappyMeals.Storyboard.pdf)
 
