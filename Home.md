@@ -34,7 +34,7 @@ here is our assignment description
 
 > [HappyMeals Storybaord labels.xlsl](https://github.com/CMPUT301F22T16/HappyMeals/files/9781793/Activity_Labels.xlsx)
 
-> [HappyMeals Storyboard(with flow and where requirements were satisfied).png](https://user-images.githubusercontent.com/83853960/195938860-10e1bcef-227c-44bf-a5eb-2a40bc524210.png)
+> [HappyMeals Storyboard(with flow).png](https://user-images.githubusercontent.com/83853960/195938860-10e1bcef-227c-44bf-a5eb-2a40bc524210.png)
 
 > [HappyMeals Storyboard (figma link)](https://www.figma.com/file/VPVB3jboqGwfPaEEkNlH0u/HappyMeals-Storyboard?node-id=4%3A0)
 
