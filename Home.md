@@ -34,7 +34,7 @@ here is our assignment description
 
 > [HappyMeals Storybaord labels.xlsl](https://github.com/CMPUT301F22T16/HappyMeals/files/9781793/Activity_Labels.xlsx)
 
-> [HappyMeals Storyboard(with flow).png](https://user-images.githubusercontent.com/83853960/195938860-10e1bcef-227c-44bf-a5eb-2a40bc524210.png)
+> [HappyMeals Storyboard(with flow and where requirements were satisfied).png](https://user-images.githubusercontent.com/83853960/195938860-10e1bcef-227c-44bf-a5eb-2a40bc524210.png)
 
 ### CRC
 > [HappyMeals CRC.png](https://user-images.githubusercontent.com/69915903/195744940-0585e672-aad4-4251-9da0-4b73325c6134.png)
