@@ -36,6 +36,8 @@ here is our assignment description
 
 > [HappyMeals Storyboard(with flow and where requirements were satisfied).png](https://user-images.githubusercontent.com/83853960/195938860-10e1bcef-227c-44bf-a5eb-2a40bc524210.png)
 
+> [HappyMeals Storyboard(figma link).png](https://www.figma.com/file/VPVB3jboqGwfPaEEkNlH0u/HappyMeals-Storyboard?node-id=4%3A0)
+
 ### CRC
 > [HappyMeals CRC.png](https://user-images.githubusercontent.com/69915903/195744940-0585e672-aad4-4251-9da0-4b73325c6134.png)
 
