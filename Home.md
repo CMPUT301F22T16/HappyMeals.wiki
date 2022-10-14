@@ -22,6 +22,7 @@ here is our assignment description
 * [06 October 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-2022-10-06)
 * [07 October 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-2022-10-07)
 * [09 October 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-2022-10-09)
+* [13 October 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-2022-10-13)
 
 ***
 # Project Milestones
