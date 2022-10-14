@@ -31,3 +31,6 @@ here is our assignment description
 2. Part two
 > [HappyMeals Storyboard.pdf](https://github.com/CMPUT301F22T16/HappyMeals/files/9742637/HappyMeals.Storyboard.pdf)
 
+> [HappyMeals Storybaord labels.xlsl](https://github.com/CMPUT301F22T16/HappyMeals/files/9781793/Activity_Labels.xlsx)
+
+
