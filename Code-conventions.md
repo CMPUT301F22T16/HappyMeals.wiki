@@ -24,6 +24,6 @@ If clarification is needed, please use inline comments.
 
 
 # PR Conventions
-Pulls are per user stories (tickets). If user story is too big, divide it into multiple sub-tickets (E.G. US 2.03.01 -> US 2.03.01.5 and US 2.03.01.10).
+Pulls are per user stories (tickets). If user story is too big, divide it into multiple sub-tickets (E.G. US 2.03.01 -> US 2.03.01.05 and US 2.03.01.10).
 
 Always pull before pushing to avoid merge conflicts.
