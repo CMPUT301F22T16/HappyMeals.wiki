@@ -1,7 +1,9 @@
 # Documentation and Commenting
-For documentation of functions, methods, and variables - JAVADOC
+## Documentation of Functions, Methods, and Variables 
+JAVADOC
 
-For commenting/clarifying -INLINE COMMENTS
+## For commenting/clarifying
+INLINE COMMENTS
 
 # Naming Conventions
 ## Variables
