@@ -1,5 +1,6 @@
 # Documentation and Commenting
 For documentation of functions, methods, and variables - JAVADOC
+
 For commenting/clarifying -INLINE COMMENTS
 
 # Naming Conventions
