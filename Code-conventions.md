@@ -15,7 +15,7 @@ CamelCase (start with uppercase letter)
 ## Functions
 camelCase (start with lowercase letter)
 
-##Testing Conventions
+## Testing Conventions
 Make a testing file for each Module. 
 
 Testing files SHOULD NOT be documented.
