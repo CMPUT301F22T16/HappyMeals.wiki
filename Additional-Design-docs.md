@@ -1,7 +1,7 @@
 # This Page contains additional design documents and diagrams used for the project.
 
 ## Note
-* This page can be just to state any assumptions that team members make during their course of development. 
+* This page can be used to state any assumptions that team members make during their course of development. 
 * Also refer to this page if you are trying to assume something, to check if someone already implemented a feature in a way.
 
 # Database ER
