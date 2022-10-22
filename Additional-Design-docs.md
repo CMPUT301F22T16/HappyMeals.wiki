@@ -13,4 +13,3 @@
 
 ![happymeals_db drawio](https://user-images.githubusercontent.com/69915903/197318571-d066348b-d014-4843-9e5d-9439efa70037.png)
 
-![](https://user-images.githubusercontent.com/69915903/197318571-d066348b-d014-4843-9e5d-9439efa70037.png)
