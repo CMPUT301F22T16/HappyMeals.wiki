@@ -29,11 +29,11 @@ here is our assignment description
 [Here](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Code-conventions)
 ***
 # Additional Docs
-
+[Design documents](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Additional-Design-docs)
 
 ***
 # Project Milestones
-## 1. Part one[Design documents](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Additional-Design-docs)
+## 1. Part one
 > [Team](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633)
 ## 2. Part two
 ### Storyboard
