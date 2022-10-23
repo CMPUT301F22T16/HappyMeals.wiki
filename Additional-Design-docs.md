@@ -11,5 +11,5 @@
 * However, an initial database modelling is good for team members to know how the system is working in the background
 * Caution: This ER doesn't reflect all the constraints that we want our application to have but the NoSQL database doesn't enforce anything. Hence, you can always refer to the document templates to check how the documents in a collection look like.
 
-![happymeals_db drawio](https://user-images.githubusercontent.com/69915903/197318571-d066348b-d014-4843-9e5d-9439efa70037.png)
+![happymeals_db drawio](https://user-images.githubusercontent.com/69915903/197367496-1c47d512-4e07-4fd7-ba9b-6f924eb280c5.png)
 
