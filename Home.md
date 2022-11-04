@@ -31,6 +31,11 @@ here is our assignment description
 # Conventions
 [Here](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Code-conventions)
 ***
+
+# Sprints
+[Here](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Sprints)
+***
+
 # Additional Docs
 [Design documents](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Additional-Design-docs)
 
