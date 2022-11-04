@@ -5,7 +5,7 @@
 | ------------- | ------------- |------------- |
 | Qi Zhou  | qzhou2 |Jayparkrighthere |
 | John Yu  | junye  | JohnYu2000  |
-| Mohammad Hammad  | hammad  |MHUalberta  |
+| Mohammad Hammad  | hammad  |Added methods for DBHandler related to modification of Storages, Users, and Ingredients  |
 | Yihe Wang  | yihe2  |yihe2  |
 | Shehraj Singh  | shehraj  | Added methods for DBHandler related to modifications of Recipes, Meals and MealPlans. Started working on RecipeListActivity. |
 | Tianyuan Fang  | tianyuan  |CarlHat  |
