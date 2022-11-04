@@ -17,7 +17,7 @@
 
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
-| Qi Zhou  | qzhou2 |Jayparkrighthere |
+| Qi Zhou  | qzhou2 | Completed work on Meal Relating activites: MPMyMealsActivity,MPPickRecipeActivity and MPMealRecipeList. Integrated Meal plan activities with Meal activities.Fix recipe deleting issue. Modify on methods for DBHandle related to recipe and meals activity. |
 | John Yu  | junye  | JohnYu2000  |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
