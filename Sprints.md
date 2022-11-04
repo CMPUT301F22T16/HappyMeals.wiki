@@ -8,7 +8,7 @@
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients |
 | Yihe Wang  | yihe2  |Added methods for Ingredients related for adding, deleting and modifying details. Started working on UI designs.  |
 | Shehraj Singh  | shehraj  | Added methods for DBHandler related to modifications of Recipes, Meals and MealPlans. Started working on RecipeListActivity. |
-| Tianyuan Fang  | tianyuan  |CarlHat  |
+| Tianyuan Fang  | tianyuan  |build UI and set up all adapters for meal plan relating activities.  |
 
 * Everyone worked on the OOP design together.
 
@@ -22,6 +22,6 @@
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
 | Shehraj Singh  | shehraj  | Completed work on RecipeListActivity. Built MainActivity and ViewIngredientActivity. Helped members with integrating database with their code.   |
-| Tianyuan Fang  | tianyuan  |CarlHat  |
+| Tianyuan Fang  | tianyuan  |Meal Plan Relating activites. Integrated Meal plan activities with Meal activities. Modify on methods for DBHandle related to Meal Plan. Intent testing for meal plan.  |
 
 * Everyone added the UML corresponding to their work in order to build the final UML.
