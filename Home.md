@@ -59,4 +59,8 @@ here is our assignment description
 
 ## 3. Part three
 ### Storyboard
-> [HappyMeals Storyboard (figma link)](https://www.figma.com/file/VPVB3jboqGwfPaEEkNlH0u/HappyMeals-Storyboard?node-id=4%3A0)
+> [HappyMeals Storyboard (figma link)](https://www.figma.com/file/VPVB3jboqGwfPaEEkNlH0u/HappyMeals-Storyboard?node-id=4%3A0) (Link is the only way to view storyboard in high quality)
+
+> [HappyMeals Storyboard.pdf](https://github.com/CMPUT301F22T16/HappyMeals/files/9789873/HappyMeals.Storyboard.pdf)
+
+> [HappyMeals Storybaord labels.xlsl](https://github.com/CMPUT301F22T16/HappyMeals/files/9781793/Activity_Labels.xlsx)
