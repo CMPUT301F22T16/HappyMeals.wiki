@@ -63,4 +63,5 @@ here is our assignment description
 
 > [HappyMeals Storyboard.pdf](https://github.com/CMPUT301F22T16/HappyMeals/files/9789873/HappyMeals.Storyboard.pdf)
 
-> [HappyMeals Storybaord labels.xlsl](https://github.com/CMPUT301F22T16/HappyMeals/files/9781793/Activity_Labels.xlsx)
+> [HappyMeals Storybaord labels.xlsl](https://github.com/CMPUT301F22T16/HappyMeals/files/9942245/Activity_Labels.xlsx)
+
