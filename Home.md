@@ -58,3 +58,5 @@ here is our assignment description
 > [HappyMeals CRC.png](https://user-images.githubusercontent.com/69915903/195947179-a3f50397-ac2d-4eff-9f36-378a8f18a057.png)
 
 ## 3. Part three
+### Storyboard
+> [HappyMeals Storyboard (figma link)](https://www.figma.com/file/VPVB3jboqGwfPaEEkNlH0u/HappyMeals-Storyboard?node-id=4%3A0)
