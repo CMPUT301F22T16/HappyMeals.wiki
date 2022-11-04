@@ -3,7 +3,7 @@
 
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
-| Qi Zhou  | qzhou2 |Jayparkrighthere |
+| Qi Zhou  | qzhou2 |build UI and set up all adapters for meals relating activities. |
 | John Yu  | junye  | JohnYu2000  |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients |
 | Yihe Wang  | yihe2  |Added methods for Ingredients related for adding, deleting and modifying details. Started working on UI designs.  |
