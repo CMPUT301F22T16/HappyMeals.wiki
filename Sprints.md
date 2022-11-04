@@ -6,7 +6,7 @@
 | Qi Zhou  | qzhou2 |Jayparkrighthere |
 | John Yu  | junye  | JohnYu2000  |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients |
-| Yihe Wang  | yihe2  |Added methods for Ingredients related for adding, deleting and modifying details. Started working on UI designs  |
+| Yihe Wang  | yihe2  |Added methods for Ingredients related for adding, deleting and modifying details. Started working on UI designs.  |
 | Shehraj Singh  | shehraj  | Added methods for DBHandler related to modifications of Recipes, Meals and MealPlans. Started working on RecipeListActivity. |
 | Tianyuan Fang  | tianyuan  |CarlHat  |
 
