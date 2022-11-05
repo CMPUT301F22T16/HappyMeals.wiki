@@ -18,7 +18,7 @@
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
 | Qi Zhou  | qzhou2 | Completed work on Meal Relating activites: MPMyMealsActivity,MPPickRecipeActivity and MPMealRecipeList. Integrated Meal plan activities with Meal activities.Fix recipe deleting issue. Modify on methods for DBHandle related to recipe and meals activity. |
-| John Yu  | junye  | JohnYu2000  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase.
+| John Yu  | junye  | JohnYu2000  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
 | Shehraj Singh  | shehraj  | Completed work on RecipeListActivity. Built MainActivity and ViewIngredientActivity. Helped members with integrating database with their code.   |
