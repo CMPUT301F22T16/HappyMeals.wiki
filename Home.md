@@ -29,6 +29,7 @@ here is our assignment description
 * [31 October 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-minutes-2022-10-31)
 * [7 November 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-2022-11-07)
 * [14 November 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-2022-11-14)
+* [17 November 2022](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Meeting-2022-11-17) 
 
 # Conventions
 [Here](https://github.com/CMPUT301F22T16/HappyMeals/wiki/Code-conventions)
