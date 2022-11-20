@@ -5,6 +5,15 @@
 * Also refer to this page if you are trying to assume something, to check if someone already implemented a feature in a way.
 
 # Theming guidelines
+
+* Font
+1.
+2. 
+
+* Backgrounds
+1. 
+2.
+
 * Buttons
 1.
 2.
