@@ -68,3 +68,5 @@ here is our assignment description
 
 > [HappyMeals Storybaord labels.xlsl](https://github.com/CMPUT301F22T16/HappyMeals/files/9942245/Activity_Labels.xlsx)
 
+> [UML Diagram.drawio](https://github.com/CMPUT301F22T16/HappyMeals/blob/main/UML1.drawio)
+
