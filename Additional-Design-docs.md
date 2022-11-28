@@ -4,28 +4,6 @@
 * This page can be used to state any assumptions that team members make during their course of development. 
 * Also refer to this page if you are trying to assume something, to check if someone already implemented a feature in a way.
 
-# Theming guidelines
-
-* Font
-1.
-2. 
-
-* Backgrounds
-1. 
-2.
-
-* Buttons
-1.
-2.
-
-* ListViews
-1. 
-2.
-
-* Fragments
-1.
-2. 
-
 # Database ER
 ## Notes
 * The following ER is supposed to depict how initial database design looks like
