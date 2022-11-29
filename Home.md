@@ -72,7 +72,7 @@ here is our assignment description
 
 ## 4. Part four
 ### Storyboard
-
+[HappyMeals Storyboard.pdf](https://github.com/CMPUT301F22T16/HappyMeals/files/10108990/HappyMeals.Storyboard.pdf)
 
 ### UML
 
