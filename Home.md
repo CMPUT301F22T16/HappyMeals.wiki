@@ -75,6 +75,6 @@ here is our assignment description
 [HappyMeals Storyboard.pdf](https://github.com/CMPUT301F22T16/HappyMeals/files/10108990/HappyMeals.Storyboard.pdf)
 
 ### UML
-![UML Diagram](https://user-images.githubusercontent.com/97244231/204720231-6eb363cd-d462-4655-afad-6868c9c0df4f.png)
+[UML Diagram](https://user-images.githubusercontent.com/97244231/204720231-6eb363cd-d462-4655-afad-6868c9c0df4f.png)
 
 
