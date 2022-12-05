@@ -43,7 +43,7 @@
 
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
-| Qi Zhou  | qzhou2 | Completed work on Meal Relating activites: MPMyMealsActivity,MPPickRecipeActivity and MPMealRecipeList. Integrated Meal plan activities with Meal activities.Fix recipe deleting issue. Modify on methods for DBHandle related to recipe and meals activity. |
+| Qi Zhou  | qzhou2 | Completed work on scale recipes for meal plan |
 | John Yu  | junye  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
@@ -55,7 +55,7 @@
 
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
-| Qi Zhou  | qzhou2 | Completed work on Meal Relating activites: MPMyMealsActivity,MPPickRecipeActivity and MPMealRecipeList. Integrated Meal plan activities with Meal activities.Fix recipe deleting issue. Modify on methods for DBHandle related to recipe and meals activity. |
+| Qi Zhou  | qzhou2 | Fix and complete unit, intent testing for meals and meal-relating activities |
 | John Yu  | junye  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
@@ -67,7 +67,7 @@
 
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
-| Qi Zhou  | qzhou2 | Completed work on Meal Relating activites: MPMyMealsActivity,MPPickRecipeActivity and MPMealRecipeList. Integrated Meal plan activities with Meal activities.Fix recipe deleting issue. Modify on methods for DBHandle related to recipe and meals activity. |
+| Qi Zhou  | qzhou2 | Focused on UI consistency and fixing small UI bugs |
 | John Yu  | junye  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
