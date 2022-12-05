@@ -44,7 +44,7 @@
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
 | Qi Zhou  | qzhou2 | Completed work on scale recipes for meal plan |
-| John Yu  | junye  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase. |
+| John Yu  | junye  | Finished up the activity layouts and the java code for recipes. Completed the intent test for recipes. Made bug fixes in DBHandler. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
 | Shehraj Singh  | shehraj  | Worked on US 2.04.01. Extended Recipe image functionality to allow users to click or select an image.  |
