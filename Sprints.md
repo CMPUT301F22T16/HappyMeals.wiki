@@ -56,7 +56,7 @@
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
 | Qi Zhou  | qzhou2 | Fix and complete unit, intent testing for meals and meal-relating activities |
-| John Yu  | junye  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase. |
+| John Yu  | junye  | Made significant UI design improvements for recipes. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
 | Shehraj Singh  | shehraj  | Worked on making UI consistent. Made StorageActivity for users to easily see the list of storage that they have. Also changed data structures for Meal and Meal plan to accommodate new changes.  |
@@ -68,7 +68,7 @@
 | Name  | CCID |Work done |
 | ------------- | ------------- |------------- |
 | Qi Zhou  | qzhou2 | Focused on UI consistency and fixing small UI bugs |
-| John Yu  | junye  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase. |
+| John Yu  | junye  | Made finishing touches to the recipe UIs. Made modifications to the recipe intent tests. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
 | Shehraj Singh  | shehraj  | Completed StorageActivity along with Search capabilities. Improved IngredientList UI. Performed all unit testing and Intent testing of corresponding classes that I worked on. Helped members conglomerate the code for finalization. |
