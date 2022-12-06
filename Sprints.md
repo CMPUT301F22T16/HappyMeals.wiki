@@ -70,6 +70,6 @@
 | Qi Zhou  | qzhou2 | Focused on UI consistency and fixing small UI bugs |
 | John Yu  | junye  | Made finishing touches to the recipe UIs. Made modifications to the recipe intent tests. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
-| Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
+| Yihe Wang  | yihe2  |Completed all functionalities related to ingredients in ingredient activity, revised user ingredient class and completed corresponding intent testing and unit testing|
 | Shehraj Singh  | shehraj  | Completed StorageActivity along with Search capabilities. Improved IngredientList UI. Performed all unit testing and Intent testing of corresponding classes that I worked on. Helped members conglomerate the code for finalization. |
 | Tianyuan Fang  | tianyuan  |Meal Plan Relating activites. Integrated Meal plan activities with Meal activities. Modify on methods for DBHandle related to Meal Plan. Intent testing for meal plan.  |
