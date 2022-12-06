@@ -34,7 +34,7 @@
 | Qi Zhou  | qzhou2 | Added new features relating to Meals |
 | John Yu  | junye  | Completed work on the EditRecipe, RecipeAddIngredient, and RecipeEditIngredient activities. Created the intents in RecipeListActivity to connect it to EditRecipe. Also got my activities connected to firebase. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
-| Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
+| Yihe Wang  | yihe2  |Added view ingredient fragment, worked on UI design on ingredient activity and add ingredient activity.|
 | Shehraj Singh  | shehraj  | Implemented recipe sorting in Recipe List Activity. Also improved UI for RecipeListActivity. Sorting made to be done through fragment.|
 | Tianyuan Fang  | tianyuan  |Meal Plan Relating activites. Integrated Meal plan activities with Meal activities. Modify on methods for DBHandle related to Meal Plan. Intent testing for meal plan.  |
 
