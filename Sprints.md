@@ -58,7 +58,7 @@
 | Qi Zhou  | qzhou2 | Fix and complete unit, intent testing for meals and meal-relating activities |
 | John Yu  | junye  | Made significant UI design improvements for recipes. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
-| Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
+| Yihe Wang  | yihe2  |Worked on adding location fragments and alert dialog for deleting an ingredient, finalized UI design for all ingredient-related activities and fragments.|
 | Shehraj Singh  | shehraj  | Worked on making UI consistent. Made StorageActivity for users to easily see the list of storage that they have. Also changed data structures for Meal and Meal plan to accommodate new changes.  |
 | Tianyuan Fang  | tianyuan  |Meal Plan Relating activites. Integrated Meal plan activities with Meal activities. Modify on methods for DBHandle related to Meal Plan. Intent testing for meal plan.  |
 
