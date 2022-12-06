@@ -46,7 +46,7 @@
 | Qi Zhou  | qzhou2 | Completed work on scale recipes for meal plan |
 | John Yu  | junye  | Finished up the activity layouts and the java code for recipes. Completed the intent test for recipes. Made bug fixes in DBHandler. |
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
-| Yihe Wang  | yihe2  |Completed works related to Ingredient activities and its design.  |
+| Yihe Wang  | yihe2  |Worked on ingredient unit category listing, fixed issues which causes fragments to crash and linked category selection to the chosen unit.|
 | Shehraj Singh  | shehraj  | Worked on US 2.04.01. Extended Recipe image functionality to allow users to click or select an image.  |
 | Tianyuan Fang  | tianyuan  |Meal Plan Relating activites. Integrated Meal plan activities with Meal activities. Modify on methods for DBHandle related to Meal Plan. Intent testing for meal plan.  |
 
