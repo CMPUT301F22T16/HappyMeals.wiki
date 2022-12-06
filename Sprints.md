@@ -60,7 +60,7 @@
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Worked on adding location fragments and alert dialog for deleting an ingredient, finalized UI design for all ingredient-related activities and fragments.|
 | Shehraj Singh  | shehraj  | Worked on making UI consistent. Made StorageActivity for users to easily see the list of storage that they have. Also changed data structures for Meal and Meal plan to accommodate new changes.  |
-| Tianyuan Fang  | tianyuan  |Meal Plan Relating activites. Integrated Meal plan activities with Meal activities. Modify on methods for DBHandle related to Meal Plan. Intent testing for meal plan.  |
+| Tianyuan Fang  | tianyuan  |Meal Plan Bug fixes. Meal Plan Data Structure change. Shopping List Activities. DBhandler relating to the shopping list.  |
 
 # Sprint 6
 
@@ -72,4 +72,4 @@
 | Mohammad Hammad  | hammad  |Added/worked on methods for DBHandler related to modification of Storages, Users (partial), and Ingredients. Helped members with integrating database with their code.  |
 | Yihe Wang  | yihe2  |Completed all functionalities related to ingredients in ingredient activity, revised user ingredient class and completed corresponding intent testing and unit testing.|
 | Shehraj Singh  | shehraj  | Completed StorageActivity along with Search capabilities. Improved IngredientList UI. Performed all unit testing and Intent testing of corresponding classes that I worked on. Helped members conglomerate the code for finalization. |
-| Tianyuan Fang  | tianyuan  |Meal Plan Relating activites. Integrated Meal plan activities with Meal activities. Modify on methods for DBHandle related to Meal Plan. Intent testing for meal plan.  |
+| Tianyuan Fang  | tianyuan  |Shopping List Activities. DBhandler relating to the shopping list. Shopping List unit conversion. Add ingredients from the shopping list to the ingredients.  |
